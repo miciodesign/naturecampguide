@@ -709,19 +709,19 @@ def _region_slug(region_it):
 REGION_TEXTS = {
   "Emilia-Romagna": {
     "it": {
-      "title": "Spiagge e campeggi naturisti in Emilia-Romagna",
-      "desc": "Guida alle spiagge naturiste e ai campeggi FKK in Emilia-Romagna: Lido di Dante (Bassona) a Ravenna, campeggi affiliati e tutto quello che serve sapere prima di partire.",
-      "intro": "L'Emilia-Romagna ospita una delle spiagge naturiste più frequentate dell'Adriatico: il Lido di Dante (o Bassona), a sud di Ravenna, una striscia di sabbia selvaggia protetta dalla pineta ravennate. La costa romagnola è pianeggiante, comoda da raggiungere in auto e ben servita dai campeggi della zona. La stagione migliore va da giugno a settembre.",
+      "title": "Spiagge naturiste Emilia-Romagna — Lido di Dante e campeggi FKK",
+      "desc": "Guida completa alle spiagge naturiste in Emilia-Romagna: Lido di Dante (Bassona) a 15 km da Ravenna, accesso gratuito, campeggio FENAIT a 500 m. Stagione giugno–settembre.",
+      "intro": "L'Emilia-Romagna è la regione italiana con la tradizione naturista adriatica più consolidata. La spiaggia principale è il <strong>Lido di Dante</strong>, chiamata anche Bassona, a circa 15 km a sud di Ravenna nel Parco del Delta del Po: 800 metri di sabbia fine e pineta adriatica, ufficialmente naturista e riconosciuta dalla FENAIT. L'accesso è gratuito — si lascia l'auto al parcheggio e si raggiunge la spiaggia a piedi (20 minuti) o in bici lungo un sentiero panoramico. A 500 metri si trova il campeggio convenzionato FENAIT, aperto da maggio a settembre. La costa romagnola è pianeggiante e facilmente raggiungibile: Ravenna è collegata in treno da Bologna (45 min) e Milano (2h). Dal casello autostradale A14 di Ravenna Sud si arriva alla spiaggia in 20 minuti. La stagione migliore va da <strong>giugno a settembre</strong>; luglio e agosto sono i mesi più frequentati.",
     },
     "en": {
-      "title": "Naturist beaches and campsites in Emilia-Romagna",
-      "desc": "Guide to naturist beaches and FKK campsites in Emilia-Romagna: Lido di Dante (Bassona) near Ravenna, affiliated campsites and everything you need to know before you go.",
-      "intro": "Emilia-Romagna is home to one of the most popular naturist beaches on the Adriatic: Lido di Dante (Bassona), south of Ravenna, a wild strip of sand sheltered by the Ravenna pine forest. The Romagna coast is flat, easy to reach by car and well served by campsites in the area. The best season runs from June to September.",
+      "title": "Naturist beaches Emilia-Romagna — Lido di Dante & FKK campsites",
+      "desc": "Complete guide to naturist beaches in Emilia-Romagna: Lido di Dante (Bassona) 15 km from Ravenna, free access, FENAIT campsite 500 m away. Season June–September.",
+      "intro": "Emilia-Romagna is Italy's region with the most established Adriatic naturist tradition. The main beach is <strong>Lido di Dante</strong>, also known as Bassona, about 15 km south of Ravenna within the Po Delta Park: 800 metres of fine sand and Adriatic pine forest, officially naturist and recognised by FENAIT. Access is free — park the car and walk to the beach (20 minutes) or cycle along a scenic path. A FENAIT-affiliated campsite lies 500 metres away, open May to September. The Romagna coast is flat and easy to reach: Ravenna is connected by train from Bologna (45 min) and Milan (2h). From the A14 Ravenna Sud motorway exit, the beach is 20 minutes away. The best season runs from <strong>June to September</strong>; July and August are the busiest months.",
     },
     "de": {
-      "title": "FKK-Strände und Campingplätze in der Emilia-Romagna",
-      "desc": "Reiseführer zu FKK-Stränden und Naturisten-Campingplätzen in der Emilia-Romagna: Lido di Dante (Bassona) bei Ravenna und alles, was Sie vor der Abreise wissen müssen.",
-      "intro": "Die Emilia-Romagna beherbergt einen der beliebtesten FKK-Strände der Adria: Lido di Dante (Bassona), südlich von Ravenna, ein wilder Sandstreifen, geschützt durch den Ravenna-Pinienwald. Die Küste der Romagna ist flach, bequem mit dem Auto erreichbar und gut mit Campingplätzen in der Umgebung versorgt. Die beste Reisezeit ist Juni bis September.",
+      "title": "FKK-Strände Emilia-Romagna — Lido di Dante & Naturisten-Camping",
+      "desc": "Reiseführer zu FKK-Stränden in der Emilia-Romagna: Lido di Dante (Bassona) 15 km von Ravenna, kostenloser Zugang, FENAIT-Campingplatz 500 m entfernt. Saison Juni–September.",
+      "intro": "Die Emilia-Romagna ist die italienische Region mit der längsten Adriatischen FKK-Tradition. Der Hauptstrand ist <strong>Lido di Dante</strong>, auch Bassona genannt, etwa 15 km südlich von Ravenna im Po-Delta-Park: 800 Meter feiner Sand und adriatischer Pinienwald, offiziell FKK-Strand und von der FENAIT anerkannt. Der Zugang ist kostenlos — Parkplatz nutzen und zu Fuß (20 Minuten) oder mit dem Fahrrad auf einem Panoramaweg zum Strand. 500 Meter entfernt liegt ein FENAIT-Campingplatz, geöffnet von Mai bis September. Die Küste der Romagna ist flach und gut erreichbar: Ravenna ist per Zug von Bologna (45 Min.) und Mailand (2h) verbunden. Vom Autobahnabschnitt A14 Ravenna Süd sind es 20 Minuten. Die beste Reisezeit ist <strong>Juni bis September</strong>; Juli und August sind die beliebtesten Monate.",
     },
   },
   "Lazio": {
@@ -1736,6 +1736,91 @@ ARTICLES = [
 
 <h2>Woher weiß ich, ob ein Campingplatz ein „echter" Naturistencampingplatz ist?</h2>
 <p>INF- oder ENF-angeschlossene Campingplätze sind die offiziell anerkannten. Alle Campingplätze in unserem Führer sind verifiziert. Seien Sie vorsichtig bei Websites, die sich ohne Mitgliedschaft als „naturistisch" bezeichnen: Ihre Erwartungen und Atmosphäre können sich stark von einem traditionellen Naturistencampingplatz unterscheiden.</p>""",
+    },
+  },
+  {
+    "slug": "valalta-guida-completa",
+    "date": "2026-11-27",
+    "min_read": 6,
+    "title": {
+      "it": "Valalta, Rovigno: guida completa al più grande resort naturista d'Istria",
+      "en": "Valalta, Rovinj: complete guide to Istria's largest naturist resort",
+      "de": "Valalta, Rovinj: vollständiger Reiseführer zum größten Naturisten-Resort Istriens",
+    },
+    "summary": {
+      "it": "Valalta è il resort naturista più grande e attrezzato dell'Istria croata: 120 ettari, 4 km di costa, 5 ristoranti e piscine. Tutto quello che devi sapere prima di prenotare.",
+      "en": "Valalta is the largest and best-equipped naturist resort in Croatian Istria: 120 hectares, 4 km of coast, 5 restaurants and pools. Everything you need to know before booking.",
+      "de": "Valalta ist das größte und bestausgestattete Naturisten-Resort in der kroatischen Istrien: 120 Hektar, 4 km Küste, 5 Restaurants und Pools. Alles, was Sie vor der Buchung wissen müssen.",
+    },
+    "body": {
+      "it": """<p class="lead">Valalta è probabilmente il resort naturista più conosciuto del Mediterraneo orientale. 120 ettari all'imbocco del Canale di Leme, 7 km da Rovigno, oltre 4 km di costa propria: numeri che giustificano la reputazione. Ma cosa si trova davvero, e per chi è adatto?</p>
+
+<h2>Dove si trova e come arrivarci</h2>
+<p>Valalta si trova a 7 km a nord di Rovigno (Rovinj), sulla costa istriana della Croazia. L'indirizzo è Červenka 5, 52210 Rovinj. Con l'auto: dall'autostrada A9/E751, uscita Rovinj, poi seguire le indicazioni per Valalta. Il campeggio è raggiungibile in traghetto da Venezia (Venezia-Rovigno, circa 3h30) oppure in aereo atterrando a Pola (45 min d'auto) o Trieste (1h30). La stagione va da inizio maggio a fine settembre.</p>
+
+<h2>Le dimensioni e la costa</h2>
+<p>120 ettari è una superficie equivalente a 170 campi da calcio. La costa propria supera i 4 km, con spiagge rocciose alternate a calette sabbiose, pontili per immergersi e zone d'ombra naturale. Non è una spiaggia attrezzata con file di lettini: è una costa selvaggia dove ci si organizza autonomamente, il che piace a molti e lascia perplessi chi cerca servizi da resort mediterraneo classico.</p>
+<p>Il fondale è pulito e graduale, adatto a chi nuota poco quanto agli appassionati di snorkeling. Le acque dell'Adriatico settentrionale sono limpide e relativamente calme rispetto al mare aperto.</p>
+
+<h2>Strutture e servizi</h2>
+<p>Valalta ha una dotazione da piccola città: 5 ristoranti e bar, supermercato, panificio, farmacia, bancomat, noleggio biciclette, marina da 250 posti, campi da tennis e beach volley, animazione serale. Le piscine sono tre: una riscaldata, una d'acqua di mare e una coperta. Il Wi-Fi è gratuito su tutto il campeggio. I sanitari vengono costantemente citati nelle recensioni come il punto di forza: valutazione 4,7/5 su Avtokampi, "eccellenti" su Campercontact, ADAC Superplatz 2024.</p>
+
+<h2>Alloggi disponibili</h2>
+<p>Le opzioni vanno dalla piazzola classica (760 disponibili, alcune con vista mare diretta) ai bungalow, appartamenti, mobile home e tende glamping. Chi vuole l'esperienza più economica porta la propria tenda o il camper; chi preferisce non attrezzarsi trova alloggi moderni con aria condizionata. I prezzi variano molto in base al periodo: una piazzola in alta stagione (luglio–agosto) può costare intorno agli 80 euro a notte per due persone incluse.</p>
+
+<h2>Per chi è adatto</h2>
+<p>Valalta funziona benissimo per le <strong>famiglie</strong>: le strutture per bambini sono numerose, l'animazione è organizzata e la comunità naturista è tradizionalmente accogliente con i più piccoli. È adatto anche alle <strong>coppie</strong> che cercano un resort attrezzato senza rinunciare all'atmosfera naturista. Chi cerca silenzio e isolamento potrebbe trovarlo un po' affollato in alta stagione.</p>
+<p>Attenzione: Valalta non richiede la tessera INF all'ingresso, ma si può acquistare una tessera giornaliera sul posto.</p>
+
+<h2>Prezzi e prenotazione</h2>
+<p>La prenotazione anticipata è fortemente consigliata per luglio e agosto, quando il campeggio è quasi sempre al completo. Il sito ufficiale è <a href="https://www.valalta.hr" rel="nofollow noopener" target="_blank">valalta.hr</a>. I prezzi includono l'accesso a tutte le strutture comuni; solo alcuni servizi premium (SPA, noleggi) sono a pagamento separato.</p>
+
+<h2>Cosa portare</h2>
+<p>Il telo personale è obbligatorio come in tutti i campeggi naturisti. Scarpe da scoglio per le zone rocciose della costa. Bicicletta (o noleggiarla sul posto): le dimensioni del campeggio rendono gli spostamenti a piedi lunghi. Crema solare in quantità generosa, specialmente per i primi giorni.</p>""",
+      "en": """<p class="lead">Valalta is probably the best-known naturist resort in the eastern Mediterranean. 120 hectares at the mouth of the Lim Channel, 7 km from Rovinj, with over 4 km of private coastline — numbers that justify the reputation. But what will you actually find there, and who is it right for?</p>
+
+<h2>Location and how to get there</h2>
+<p>Valalta is located 7 km north of Rovinj, on the Istrian coast of Croatia. Address: Červenka 5, 52210 Rovinj. By car: from the A9/E751 motorway, take the Rovinj exit, then follow signs for Valalta. The site is also reachable by ferry from Venice (Venice–Rovinj, approx. 3h30) or by flying into Pula (45 min drive) or Trieste (1h30). The season runs from early May to late September.</p>
+
+<h2>Size and coastline</h2>
+<p>120 hectares is roughly the size of 170 football pitches. The private coastline stretches more than 4 km, with rocky shores alternating with sandy coves, diving platforms and natural shade. This is not a beach lined with sunbeds and parasols — it is a wild coast where you set yourself up independently, which many guests love and others find surprising after expecting a classic Mediterranean resort experience.</p>
+<p>The seabed is clean and gently sloping, suitable for non-swimmers and snorkellers alike. The waters of the northern Adriatic are clear and relatively calm.</p>
+
+<h2>Facilities and services</h2>
+<p>Valalta runs like a small town: 5 restaurants and bars, supermarket, bakery, pharmacy, ATM, bicycle hire, a 250-berth marina, tennis and beach volleyball courts, evening entertainment. There are three pools: a heated pool, a seawater pool and an indoor pool. Wi-Fi is free throughout. The sanitary blocks are consistently the top-rated feature: 4.7/5 on Avtokampi, "excellent" on Campercontact, ADAC Superplatz 2024.</p>
+
+<h2>Accommodation options</h2>
+<p>Choices range from standard pitches (760 available, some with direct sea views) to bungalows, apartments, mobile homes and glamping tents. Those wanting the most affordable stay bring their own tent or motorhome; those who prefer not to self-cater find modern, air-conditioned accommodation. Prices vary considerably by period: a pitch in high season (July–August) can cost around €80 per night for two people including entry.</p>
+
+<h2>Who is it right for</h2>
+<p>Valalta works very well for <strong>families</strong>: children's facilities are plentiful, the entertainment programme is well organised and the naturist community is traditionally welcoming to younger guests. It also suits <strong>couples</strong> looking for a well-equipped resort without giving up the naturist atmosphere. Those seeking peace and isolation may find it rather busy in high season.</p>
+<p>Note: Valalta does not require an INF card on arrival, but a day membership can be purchased on site.</p>
+
+<h2>Prices and booking</h2>
+<p>Advance booking is strongly recommended for July and August, when the site is almost always full. The official website is <a href="https://www.valalta.hr" rel="nofollow noopener" target="_blank">valalta.hr</a>. Prices include access to all shared facilities; a few premium services (spa, rentals) are charged separately.</p>
+
+<h2>What to bring</h2>
+<p>A personal towel is compulsory, as at all naturist campsites. Water shoes for the rocky parts of the coast. A bicycle (or hire one on site): the size of the camp makes walking long distances tiring. Generous amounts of sun cream, especially in the first few days.</p>""",
+      "de": """<p class="lead">Valalta ist wahrscheinlich das bekannteste Naturisten-Resort im östlichen Mittelmeerraum. 120 Hektar am Eingang des Limfjords, 7 km von Rovinj, mit über 4 km eigener Küste — Zahlen, die den Ruf rechtfertigen. Aber was findet man wirklich dort, und für wen ist es geeignet?</p>
+
+<h2>Lage und Anreise</h2>
+<p>Valalta liegt 7 km nördlich von Rovinj an der istrischen Küste Kroatiens. Adresse: Červenka 5, 52210 Rovinj. Mit dem Auto: Autobahn A9/E751, Ausfahrt Rovinj, dann den Schildern nach Valalta folgen. Das Gelände ist auch per Fähre von Venedig (Venedig–Rovinj, ca. 3h30) oder per Flug nach Pula (45 Min. Fahrt) oder Triest (1h30) erreichbar. Die Saison läuft von Anfang Mai bis Ende September.</p>
+
+<h2>Größe und Küste</h2>
+<p>120 Hektar entsprechen etwa 170 Fußballfeldern. Die eigene Küstenlinie erstreckt sich über 4 km, mit Felsküsten abwechselnd mit Sandcaletas, Tauchplattformen und natürlichem Schatten. Dies ist kein Strand mit Liegestuhlreihen — es ist eine wilde Küste, an der man sich selbst einrichtet, was viele Gäste lieben und andere überrascht, die einen klassischen mediterranen Ferienort erwartet haben.</p>
+
+<h2>Einrichtungen und Services</h2>
+<p>Valalta funktioniert wie eine kleine Stadt: 5 Restaurants und Bars, Supermarkt, Bäckerei, Apotheke, Geldautomat, Fahrradverleih, Marina mit 250 Plätzen, Tennis- und Beachvolleyballfelder, Abendunterhaltung. Es gibt drei Pools: einen beheizten Pool, einen Meerwasserpool und ein Hallenbad. WLAN ist auf dem gesamten Gelände kostenlos. Die Sanitäranlagen werden durchgehend als stärkster Punkt bewertet: 4,7/5 auf Avtokampi, „ausgezeichnet" auf Campercontact, ADAC Superplatz 2024.</p>
+
+<h2>Unterkunftsmöglichkeiten</h2>
+<p>Die Möglichkeiten reichen vom Standard-Stellplatz (760 verfügbar, einige mit direktem Meerblick) bis zu Bungalows, Apartments, Mobilheimen und Glamping-Zelten. Wer möglichst günstig bleiben möchte, bringt eigenes Zelt oder Wohnmobil mit; wer komfortabler wohnen möchte, findet moderne, klimatisierte Unterkünfte. Die Preise variieren stark je nach Zeitraum: Ein Stellplatz in der Hochsaison (Juli–August) kann rund 80 Euro pro Nacht für zwei Personen inkl. Eintritt kosten.</p>
+
+<h2>Für wen ist es geeignet</h2>
+<p>Valalta eignet sich sehr gut für <strong>Familien</strong>: Kindereinrichtungen sind zahlreich, das Unterhaltungsprogramm gut organisiert, und die Naturisten-Gemeinschaft ist traditionell offen für jüngere Gäste. Es eignet sich auch für <strong>Paare</strong>, die ein gut ausgestattetes Resort suchen, ohne auf die Naturisten-Atmosphäre zu verzichten. Wer Ruhe und Abgeschiedenheit sucht, findet es in der Hochsaison etwas belebt.</p>
+<p>Hinweis: Valalta verlangt bei der Ankunft keinen INF-Ausweis, aber eine Tagesmitgliedschaft kann vor Ort erworben werden.</p>
+
+<h2>Was mitbringen</h2>
+<p>Ein persönliches Handtuch ist wie auf allen Naturistencampingplätzen Pflicht. Wasserschuhe für die felsigen Küstenabschnitte. Ein Fahrrad (oder eines vor Ort leihen): Die Größe des Geländes macht lange Fußwege ermüdend. Reichlich Sonnencreme, besonders in den ersten Tagen.</p>""",
     },
   },
 ]
