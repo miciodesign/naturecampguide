@@ -1823,6 +1823,145 @@ ARTICLES = [
 <p>Ein persönliches Handtuch ist wie auf allen Naturistencampingplätzen Pflicht. Wasserschuhe für die felsigen Küstenabschnitte. Ein Fahrrad (oder eines vor Ort leihen): Die Größe des Geländes macht lange Fußwege ermüdend. Reichlich Sonnencreme, besonders in den ersten Tagen.</p>""",
     },
   },
+  {
+    "slug": "naturismo-inverno-destinazioni",
+    "date": "2026-12-07",
+    "min_read": 5,
+    "title": {
+      "it": "Naturismo d'inverno: 5 destinazioni calde per non fermarsi a settembre",
+      "en": "Winter naturism: 5 warm destinations to keep going after September",
+      "de": "Naturismus im Winter: 5 warme Reiseziele nach der Sommersaison",
+    },
+    "summary": {
+      "it": "La stagione naturista non finisce con settembre. Canarie, Algarve, Costa Rica, Tailandia e Marocco offrono spiagge libere e campeggi aperti tutto l'anno. Ecco dove andare.",
+      "en": "The naturist season doesn't end in September. Canary Islands, Algarve, Costa Rica, Thailand and Morocco offer free beaches and year-round open campsites. Here's where to go.",
+      "de": "Die Naturisten-Saison endet nicht im September. Kanarische Inseln, Algarve, Costa Rica, Thailand und Marokko bieten Freikörperstrände und ganzjährig geöffnete Campingplätze.",
+    },
+    "body": {
+      "it": """<p class="lead">Per molti naturisti europei la stagione finisce quando chiude l'ultimo campeggio della Bretagna o della Dalmazia — di solito a fine settembre. Ma non deve essere così. Ci sono destinazioni a meno di quattro ore di volo dall'Italia dove si pratica il naturismo in pieno inverno, con temperature tra i 20 e i 28 gradi.</p>
+
+<h2>1. Canarie (Spagna) — la scelta più vicina</h2>
+<p>Gran Canaria è la capitale europea del naturismo invernale. La spiaggia di <strong>Maspalomas</strong>, con le sue dune e i 3 km di costa ufficialmente naturista, è frequentata tutto l'anno. Temperature medie tra 20 e 24°C anche a dicembre e gennaio. Fuerteventura ha spiagge naturiste meno organizzate ma più selvagge, ideali per chi vuole evitare la massa. Voli diretti da quasi tutti gli aeroporti italiani, spesso economici.</p>
+
+<h2>2. Algarve (Portogallo) — per novembre e marzo</h2>
+<p>L'Algarve non è una destinazione tipicamente invernale, ma novembre e marzo sono perfetti: il mare è ancora caldo (19-21°C), i campeggi naturisti sono aperti e le spiagge sono quasi deserte. <strong>Praia do Barril</strong> e la costa tra Tavira e Vila Real de Santo António hanno lunghi tratti naturisti informalmente accettati. Meno adatta a dicembre e gennaio per il clima più fresco.</p>
+
+<h2>3. Marocco — per chi vuole qualcosa di diverso</h2>
+<p>Il naturismo in Marocco è legalmente in una zona grigia, ma alcune spiagge isolate della costa atlantica — tra Agadir e Essaouira — sono frequentate da naturisti europei senza problemi. Non aspettarti campeggi affiliati INF: è naturismo di fatto, non organizzato. Clima ottimo da ottobre ad aprile, voli diretti dall'Italia, costo della vita basso.</p>
+
+<h2>4. Tailandia — per i mesi più freddi</h2>
+<p>La Tailandia non ha strutture naturiste ufficiali, ma alcune spiagge di isole meno turistiche (Ko Lanta, Ko Phayam) sono frequentate da naturisti senza difficoltà. Gennaio e febbraio sono i mesi migliori: clima secco, mare caldo, bassa stagione turistica. È naturismo "informale" — non troverai campeggi ACNN né tessere richieste, ma nessuno ti disturberà in spiagge semi-deserte.</p>
+
+<h2>5. Costa Rica — per chi può permettersi il lungo raggio</h2>
+<p>La Costa Rica ha alcune delle spiagge naturiste più belle del continente americano, in particolare sulla <strong>Penisola di Osa</strong> e nella zona di Montezuma. Non ci sono campeggi affiliati INF ma esistono ecolodge e strutture orientate al naturismo. Stagione secca da dicembre ad aprile — perfetta per sfuggire all'inverno europeo. Il volo diretto da Madrid dura circa 11 ore.</p>
+
+<h2>Cosa tenere a mente per il naturismo invernale</h2>
+<p>Fuori dall'Europa, il contesto legale e culturale cambia radicalmente. Prima di qualsiasi viaggio, verifica le leggi locali: in molti paesi il naturismo in luoghi non designati è illegale anche se tollerato. L'INF-FNI pubblica una mappa dei paesi con strutture affiliate; per il resto, gruppi e forum naturisti locali sono la fonte migliore per sapere cosa è davvero praticabile.</p>""",
+      "en": """<p class="lead">For many European naturists the season ends when the last campsite in Brittany or Dalmatia closes — usually at the end of September. But it doesn't have to be that way. There are destinations less than four hours' flight from most of Europe where naturism is practised in the depths of winter, with temperatures between 20 and 28°C.</p>
+
+<h2>1. Canary Islands (Spain) — the closest option</h2>
+<p>Gran Canaria is the European capital of winter naturism. <strong>Maspalomas</strong> beach, with its dunes and 3 km of officially naturist coastline, is busy year-round. Average temperatures of 20–24°C even in December and January. Fuerteventura has less organised but wilder naturist beaches, ideal for those wanting to avoid crowds. Direct flights from most European airports, often cheap.</p>
+
+<h2>2. Algarve (Portugal) — for November and March</h2>
+<p>The Algarve is not a typical winter destination, but November and March are ideal: the sea is still warm (19–21°C), naturist campsites are open and beaches are almost deserted. <strong>Praia do Barril</strong> and the coast between Tavira and Vila Real de Santo António have long stretches that are informally accepted as naturist. Less suitable in December and January because of cooler weather.</p>
+
+<h2>3. Morocco — for something different</h2>
+<p>Naturism in Morocco sits in a legal grey area, but some isolated beaches on the Atlantic coast between Agadir and Essaouira are visited by European naturists without problems. Don't expect INF-affiliated campsites: this is de facto, unorganised naturism. Excellent climate from October to April, direct flights from Europe, low cost of living.</p>
+
+<h2>4. Thailand — for the coldest months</h2>
+<p>Thailand has no official naturist facilities, but some beaches on less touristy islands (Ko Lanta, Ko Phayam) are used by naturists without difficulty. January and February are the best months: dry climate, warm sea, low tourist season. This is "informal" naturism — no ACNN campsites or required memberships, but nobody will bother you on near-empty beaches.</p>
+
+<h2>5. Costa Rica — for those who can do long-haul</h2>
+<p>Costa Rica has some of the finest naturist beaches in the Americas, particularly on the <strong>Osa Peninsula</strong> and around Montezuma. There are no INF-affiliated campsites but there are eco-lodges and naturist-friendly properties. Dry season runs December to April — perfect for escaping European winter. The direct flight from Madrid takes about 11 hours.</p>
+
+<h2>What to keep in mind for winter naturism</h2>
+<p>Outside Europe, the legal and cultural context changes dramatically. Before any trip, check local laws: in many countries naturism in non-designated places is illegal even if tolerated. The INF-FNI publishes a map of countries with affiliated facilities; for the rest, local naturist groups and forums are the best source for knowing what is genuinely practical.</p>""",
+      "de": """<p class="lead">Für viele europäische Naturisten endet die Saison, wenn der letzte Campingplatz in der Bretagne oder Dalmatien schließt — in der Regel Ende September. Das muss aber nicht so sein. Es gibt Reiseziele weniger als vier Flugstunden von Deutschland entfernt, wo man auch im tiefsten Winter Naturismus praktiziert, bei Temperaturen zwischen 20 und 28 Grad.</p>
+
+<h2>1. Kanarische Inseln (Spanien) — die nächste Option</h2>
+<p>Gran Canaria ist die europäische Hauptstadt des Winter-Naturismus. Der Strand von <strong>Maspalomas</strong> mit seinen Dünen und 3 km offiziell FKK-Küste ist das ganze Jahr über gut besucht. Durchschnittstemperaturen von 20–24°C selbst im Dezember und Januar. Fuerteventura hat weniger organisierte, aber wildere FKK-Strände — ideal für alle, die die Masse vermeiden wollen. Direktflüge von fast allen deutschen Flughäfen, oft günstig.</p>
+
+<h2>2. Algarve (Portugal) — für November und März</h2>
+<p>Die Algarve ist kein typisches Winterziel, aber November und März sind ideal: Das Meer ist noch warm (19–21°C), Naturisten-Campingplätze haben geöffnet und die Strände sind fast menschenleer. <strong>Praia do Barril</strong> und die Küste zwischen Tavira und Vila Real de Santo António haben lange informell akzeptierte FKK-Abschnitte. Weniger geeignet im Dezember und Januar wegen kühlerer Temperaturen.</p>
+
+<h2>3. Marokko — für etwas anderes</h2>
+<p>Naturismus in Marokko befindet sich in einer rechtlichen Grauzone, aber einige abgelegene Strände an der Atlantikküste zwischen Agadir und Essaouira werden von europäischen Naturisten problemlos besucht. Erwarten Sie keine INF-angeschlossenen Campingplätze: Dies ist De-facto-, nicht organisierter Naturismus. Ausgezeichnetes Klima von Oktober bis April, Direktflüge aus Deutschland, niedrige Lebenshaltungskosten.</p>
+
+<h2>4. Thailand — für die kältesten Monate</h2>
+<p>Thailand hat keine offiziellen Naturisteneinrichtungen, aber einige Strände auf weniger touristischen Inseln (Ko Lanta, Ko Phayam) werden von Naturisten problemlos genutzt. Januar und Februar sind die besten Monate: trockenes Klima, warmes Meer, Nebensaison. Dies ist „informeller" Naturismus — keine ACNN-Campingplätze oder erforderliche Mitgliedschaften, aber auf fast menschenleeren Stränden wird niemand stören.</p>
+
+<h2>5. Costa Rica — für Fernreisende</h2>
+<p>Costa Rica hat einige der schönsten Naturistenstrände Amerikas, insbesondere auf der <strong>Halbinsel Osa</strong> und rund um Montezuma. Es gibt keine INF-angeschlossenen Campingplätze, aber Öko-Lodges und naturistenfreundliche Unterkünfte. Trockenzeit läuft von Dezember bis April — perfekt zur Flucht aus dem europäischen Winter. Der Direktflug von Frankfurt dauert etwa 12 Stunden.</p>
+
+<h2>Was man beim Winter-Naturismus beachten sollte</h2>
+<p>Außerhalb Europas ändert sich der rechtliche und kulturelle Kontext erheblich. Prüfen Sie vor jeder Reise die lokalen Gesetze: In vielen Ländern ist Naturismus an nicht ausgewiesenen Orten illegal, auch wenn er geduldet wird. Die INF-FNI veröffentlicht eine Karte der Länder mit angeschlossenen Einrichtungen; für den Rest sind lokale Naturistengruppen und Foren die beste Quelle.</p>""",
+    },
+  },
+  {
+    "slug": "campeggi-naturisti-estate-2027",
+    "date": "2026-12-07",
+    "min_read": 4,
+    "title": {
+      "it": "Campeggi naturisti estate 2027: come prenotare in anticipo (e perché conviene)",
+      "en": "Naturist campsites summer 2027: how to book early (and why it's worth it)",
+      "de": "Naturisten-Campingplätze Sommer 2027: Frühbuchervorteile und wie man sie nutzt",
+    },
+    "summary": {
+      "it": "I migliori campeggi naturisti europei si esauriscono in alta stagione. Ecco quando aprono le prenotazioni, quali offrono sconti early bird e come scegliere la piazzola giusta.",
+      "en": "The best European naturist campsites fill up in high season. Here's when bookings open, which ones offer early bird discounts and how to choose the right pitch.",
+      "de": "Die besten europäischen Naturisten-Campingplätze sind in der Hochsaison ausgebucht. Wann öffnen Buchungen, welche bieten Frühbucherrabatte und wie wählt man den richtigen Stellplatz.",
+    },
+    "body": {
+      "it": """<p class="lead">Dicembre e gennaio sembrano lontani dall'estate, ma sono esattamente i mesi giusti per prenotare un campeggio naturista di qualità per il 2027. I posti migliori — piazzole fronte mare a Valalta, bungalow vista dune a Maspalomas, chalet a Euronat — vanno esauriti tra febbraio e marzo. Chi aspetta luglio trova solo gli avanzi.</p>
+
+<h2>Perché prenotare adesso</h2>
+<p>I grandi resort naturisti europei aprono le prenotazioni tra novembre e gennaio. Alcuni offrono sconti early bird del 10–15% per chi prenota entro febbraio. Ma il vantaggio principale non è economico: è la scelta. Una piazzola fronte mare a Valalta in agosto vale il doppio di una all'interno, ma se aspetti marzo è già andata. Lo stesso vale per i bungalow con vista a Montalivet o per gli alloggi migliori di Cap d'Agde.</p>
+
+<h2>I campeggi che si esauriscono prima</h2>
+<p><strong>Valalta</strong> (Istria, Croazia) — le piazzole fronte mare e i bungalow vista canale vanno via tra gennaio e marzo. Alta stagione luglio–agosto è quasi sempre sold out. <strong>Euronat</strong> (Landes, Francia) — uno dei campeggi naturisti più grandi d'Europa: 1.500 piazzole, ma i chalet e le case mobili con posizione migliore si prenotano in anticipo. <strong>Koversada</strong> (Istria) — resort storico da 50 anni, sempre pieno in luglio e agosto. <strong>Maspalomas</strong> (Gran Canaria) — le strutture naturiste con accesso diretto alle dune. <strong>Montalivet</strong> (Gironda, Francia) — il campeggio naturista più antico d'Europa, con lunghissima lista d'attesa per gli habituées.</p>
+
+<h2>Come scegliere la piazzola giusta</h2>
+<p>Fronte mare o vista mare non è lo stesso: la prima è adiacente alla spiaggia, la seconda è più in alto con visuale. Le piazzole all'ombra valgono oro in luglio e agosto — cercale nelle mappe dei campeggi. Se porti il camper, controlla la lunghezza massima accettata (molti campeggi hanno limitazioni per i veicoli sopra i 7 metri). Se vai con bambini, la vicinanza al parco giochi e alla piscina batte quasi sempre la vista mare.</p>
+
+<h2>Quando aprono le prenotazioni</h2>
+<p>La maggior parte dei grandi campeggi europei apre le prenotazioni per l'estate tra <strong>novembre e gennaio</strong>. Alcuni (Valalta, Koversada) aprono già a ottobre. Iscriviti alle newsletter dei campeggi che ti interessano: inviano un'email quando aprono le prenotazioni. Se non vuoi registrarti ovunque, controlla i siti direttamente a metà dicembre.</p>
+
+<h2>Una nota sui prezzi</h2>
+<p>I prezzi in alta stagione (luglio–agosto) sono spesso il doppio rispetto a giugno e settembre. Se hai flessibilità, la settimana del 20–27 giugno o quella del 1–7 settembre offrono spesso il miglior rapporto tra clima, folla e prezzo. I campeggi sono ancora ben aperti, il mare è caldo, e i prezzi calano del 30–40%.</p>""",
+      "en": """<p class="lead">December and January feel far from summer, but they are exactly the right months to book a quality naturist campsite for 2027. The best spots — seafront pitches at Valalta, dune-view bungalows at Maspalomas, chalets at Euronat — are gone by February or March. Those who wait until July find only what's left.</p>
+
+<h2>Why book now</h2>
+<p>Europe's major naturist resorts open bookings between November and January. Some offer early-bird discounts of 10–15% for bookings made before February. But the main advantage isn't financial: it's choice. A seafront pitch at Valalta in August is worth twice an inland one, but if you wait until March it's already gone. The same applies to view bungalows at Montalivet or the best accommodation at Cap d'Agde.</p>
+
+<h2>The campsites that fill up first</h2>
+<p><strong>Valalta</strong> (Istria, Croatia) — seafront pitches and canal-view bungalows go between January and March. High season July–August is almost always sold out. <strong>Euronat</strong> (Landes, France) — one of Europe's largest naturist campsites: 1,500 pitches, but the best-positioned chalets and mobile homes book early. <strong>Koversada</strong> (Istria) — a 50-year-old historic resort, always full in July and August. <strong>Maspalomas</strong> (Gran Canaria) — naturist facilities with direct dune access. <strong>Montalivet</strong> (Gironde, France) — Europe's oldest naturist campsite, with long waiting lists for regulars.</p>
+
+<h2>How to choose the right pitch</h2>
+<p>Seafront and sea view are not the same: the former is adjacent to the beach, the latter is higher up with a view. Shaded pitches are worth their weight in gold in July and August — look for them on campsite maps. If you're bringing a motorhome, check the maximum vehicle length accepted (many sites limit vehicles over 7 metres). If you're going with children, proximity to the playground and pool almost always beats the sea view.</p>
+
+<h2>When bookings open</h2>
+<p>Most large European campsites open summer bookings between <strong>November and January</strong>. Some (Valalta, Koversada) open as early as October. Sign up to newsletters from campsites you're interested in: they send an email when bookings open. If you'd rather not register everywhere, check sites directly in mid-December.</p>
+
+<h2>A note on prices</h2>
+<p>High season prices (July–August) are often double those of June and September. If you have flexibility, the week of 20–27 June or 1–7 September often offers the best balance of weather, crowds and price. Sites are still fully open, the sea is warm, and prices drop by 30–40%.</p>""",
+      "de": """<p class="lead">Dezember und Januar fühlen sich weit vom Sommer entfernt an, sind aber genau die richtigen Monate, um für 2027 einen hochwertigen Naturisten-Campingplatz zu buchen. Die besten Plätze — Meeresblick-Stellplätze in Valalta, Dünen-Bungalows in Maspalomas, Chalets in Euronat — sind bis Februar oder März vergeben. Wer bis Juli wartet, findet nur noch Reste.</p>
+
+<h2>Warum jetzt buchen</h2>
+<p>Europas große Naturisten-Resorts öffnen die Buchungen zwischen November und Januar. Manche bieten Frühbucherrabatte von 10–15% für Buchungen vor Februar. Der Hauptvorteil ist aber nicht finanzieller Natur: Es ist die Auswahl. Ein Meeresblick-Stellplatz in Valalta im August ist doppelt so viel wert wie ein Innenplatz, aber wenn Sie bis März warten, ist er bereits vergeben. Dasselbe gilt für Bungalows mit Aussicht in Montalivet oder die besten Unterkünfte in Cap d'Agde.</p>
+
+<h2>Die Campingplätze, die zuerst ausgebucht sind</h2>
+<p><strong>Valalta</strong> (Istrien, Kroatien) — Meeresblick-Stellplätze und Kanal-Bungalows sind zwischen Januar und März weg. Hochsaison Juli–August ist fast immer ausgebucht. <strong>Euronat</strong> (Landes, Frankreich) — einer der größten Naturisten-Campingplätze Europas: 1.500 Stellplätze, aber die besten Chalets und Mobilheime werden früh gebucht. <strong>Koversada</strong> (Istrien) — ein 50-jähriges historisches Resort, in Juli und August immer voll. <strong>Maspalomas</strong> (Gran Canaria) — Naturisteneinrichtungen mit direktem Dünenzugang. <strong>Montalivet</strong> (Gironde, Frankreich) — Europas ältester Naturisten-Campingplatz, mit langen Wartelisten für Stammgäste.</p>
+
+<h2>Wie man den richtigen Stellplatz wählt</h2>
+<p>Meerfront und Meerblick sind nicht dasselbe: Ersteres grenzt direkt an den Strand, Letzteres liegt höher mit Aussicht. Schattige Stellplätze sind im Juli und August Gold wert — suchen Sie sie auf Campingplatz-Karten. Wenn Sie mit dem Wohnmobil kommen, prüfen Sie die maximal akzeptierte Fahrzeuglänge (viele Campingplätze begrenzen Fahrzeuge über 7 Meter). Wenn Sie mit Kindern reisen, schlägt die Nähe zu Spielplatz und Pool fast immer den Meerblick.</p>
+
+<h2>Wann öffnen die Buchungen</h2>
+<p>Die meisten großen europäischen Campingplätze öffnen Sommerbuchungen zwischen <strong>November und Januar</strong>. Einige (Valalta, Koversada) öffnen bereits im Oktober. Melden Sie sich für Newsletter der Campingplätze an, die Sie interessieren: Sie schicken eine E-Mail, wenn Buchungen öffnen. Wenn Sie sich nicht überall registrieren möchten, prüfen Sie die Websites direkt Mitte Dezember.</p>
+
+<h2>Ein Hinweis zu den Preisen</h2>
+<p>Hochsaisonpreise (Juli–August) sind oft doppelt so hoch wie im Juni und September. Wenn Sie flexibel sind, bietet die Woche vom 20.–27. Juni oder 1.–7. September oft das beste Verhältnis von Wetter, Menschenmenge und Preis. Die Campingplätze sind noch vollständig geöffnet, das Meer ist warm und die Preise fallen um 30–40%.</p>""",
+    },
+  },
 ]
 
 def articles_list(lang):
