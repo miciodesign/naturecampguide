@@ -1833,9 +1833,9 @@ ARTICLES = [
       "de": "Naturismus im Winter: 5 warme Reiseziele nach der Sommersaison",
     },
     "summary": {
-      "it": "La stagione naturista non finisce con settembre. Canarie, Algarve, Costa Rica, Tailandia e Marocco offrono spiagge libere e campeggi aperti tutto l'anno. Ecco dove andare.",
-      "en": "The naturist season doesn't end in September. Canary Islands, Algarve, Costa Rica, Thailand and Morocco offer free beaches and year-round open campsites. Here's where to go.",
-      "de": "Die Naturisten-Saison endet nicht im September. Kanarische Inseln, Algarve, Costa Rica, Thailand und Marokko bieten Freikörperstrände und ganzjährig geöffnete Campingplätze.",
+      "it": "La stagione naturista non finisce con settembre. Canarie, Algarve, Costa Rica e Tailandia offrono spiagge e campeggi aperti tutto l'anno. Ecco dove andare — e cosa evitare.",
+      "en": "The naturist season doesn't end in September. Canary Islands, Algarve, Costa Rica and Thailand offer beaches and year-round open campsites. Here's where to go — and what to avoid.",
+      "de": "Die Naturisten-Saison endet nicht im September. Kanarische Inseln, Algarve, Costa Rica und Thailand bieten Strände und ganzjährig geöffnete Campingplätze — und was man meiden sollte.",
     },
     "body": {
       "it": """<p class="lead">Per molti naturisti europei la stagione finisce quando chiude l'ultimo campeggio della Bretagna o della Dalmazia — di solito a fine settembre. Ma non deve essere così. Ci sono destinazioni a meno di quattro ore di volo dall'Italia dove si pratica il naturismo in pieno inverno, con temperature tra i 20 e i 28 gradi.</p>
@@ -1846,8 +1846,8 @@ ARTICLES = [
 <h2>2. Algarve (Portogallo) — per novembre e marzo</h2>
 <p>L'Algarve non è una destinazione tipicamente invernale, ma novembre e marzo sono perfetti: il mare è ancora caldo (19-21°C), i campeggi naturisti sono aperti e le spiagge sono quasi deserte. <strong>Praia do Barril</strong> e la costa tra Tavira e Vila Real de Santo António hanno lunghi tratti naturisti informalmente accettati. Meno adatta a dicembre e gennaio per il clima più fresco.</p>
 
-<h2>3. Marocco — per chi vuole qualcosa di diverso</h2>
-<p>Il naturismo in Marocco è legalmente in una zona grigia, ma alcune spiagge isolate della costa atlantica — tra Agadir e Essaouira — sono frequentate da naturisti europei senza problemi. Non aspettarti campeggi affiliati INF: è naturismo di fatto, non organizzato. Clima ottimo da ottobre ad aprile, voli diretti dall'Italia, costo della vita basso.</p>
+<h2>3. ⚠️ Marocco — da evitare</h2>
+<p>Il Marocco merita una menzione proprio per metterlo in guardia: la nudità pubblica è <strong>illegale per legge</strong> e le sanzioni includono multe e arresto. Non si tratta di una zona grigia: il divieto è esplicito e si applica anche al topless. Non esistono spiagge naturiste designate né aree ufficiali. Se ami i paesi nordafricani, aspetta destinazioni future più adatte.</p>
 
 <h2>4. Tailandia — per i mesi più freddi</h2>
 <p>La Tailandia non ha strutture naturiste ufficiali, ma alcune spiagge di isole meno turistiche (Ko Lanta, Ko Phayam) sono frequentate da naturisti senza difficoltà. Gennaio e febbraio sono i mesi migliori: clima secco, mare caldo, bassa stagione turistica. È naturismo "informale" — non troverai campeggi ACNN né tessere richieste, ma nessuno ti disturberà in spiagge semi-deserte.</p>
@@ -1865,8 +1865,8 @@ ARTICLES = [
 <h2>2. Algarve (Portugal) — for November and March</h2>
 <p>The Algarve is not a typical winter destination, but November and March are ideal: the sea is still warm (19–21°C), naturist campsites are open and beaches are almost deserted. <strong>Praia do Barril</strong> and the coast between Tavira and Vila Real de Santo António have long stretches that are informally accepted as naturist. Less suitable in December and January because of cooler weather.</p>
 
-<h2>3. Morocco — for something different</h2>
-<p>Naturism in Morocco sits in a legal grey area, but some isolated beaches on the Atlantic coast between Agadir and Essaouira are visited by European naturists without problems. Don't expect INF-affiliated campsites: this is de facto, unorganised naturism. Excellent climate from October to April, direct flights from Europe, low cost of living.</p>
+<h2>3. ⚠️ Morocco — avoid it</h2>
+<p>Morocco deserves a mention precisely as a warning: public nudity is <strong>illegal by law</strong> and penalties include fines and arrest. This is not a grey area: the ban is explicit and applies to topless sunbathing too. There are no designated naturist beaches or official areas. If you love North African countries, wait for more suitable destinations in future articles.</p>
 
 <h2>4. Thailand — for the coldest months</h2>
 <p>Thailand has no official naturist facilities, but some beaches on less touristy islands (Ko Lanta, Ko Phayam) are used by naturists without difficulty. January and February are the best months: dry climate, warm sea, low tourist season. This is "informal" naturism — no ACNN campsites or required memberships, but nobody will bother you on near-empty beaches.</p>
@@ -1884,8 +1884,8 @@ ARTICLES = [
 <h2>2. Algarve (Portugal) — für November und März</h2>
 <p>Die Algarve ist kein typisches Winterziel, aber November und März sind ideal: Das Meer ist noch warm (19–21°C), Naturisten-Campingplätze haben geöffnet und die Strände sind fast menschenleer. <strong>Praia do Barril</strong> und die Küste zwischen Tavira und Vila Real de Santo António haben lange informell akzeptierte FKK-Abschnitte. Weniger geeignet im Dezember und Januar wegen kühlerer Temperaturen.</p>
 
-<h2>3. Marokko — für etwas anderes</h2>
-<p>Naturismus in Marokko befindet sich in einer rechtlichen Grauzone, aber einige abgelegene Strände an der Atlantikküste zwischen Agadir und Essaouira werden von europäischen Naturisten problemlos besucht. Erwarten Sie keine INF-angeschlossenen Campingplätze: Dies ist De-facto-, nicht organisierter Naturismus. Ausgezeichnetes Klima von Oktober bis April, Direktflüge aus Deutschland, niedrige Lebenshaltungskosten.</p>
+<h2>3. ⚠️ Marokko — meiden</h2>
+<p>Marokko verdient eine Erwähnung genau als Warnung: Öffentliche Nacktheit ist <strong>gesetzlich verboten</strong> und Verstöße können mit Geldstrafen und Verhaftung geahndet werden. Dies ist keine Grauzone: Das Verbot ist eindeutig und gilt auch für Oben-ohne-Sonnenbaden. Es gibt keine ausgewiesenen FKK-Strände oder offiziellen Bereiche. Wer nordafrikanische Länder liebt, sollte auf geeignetere Reiseziele in zukünftigen Artikeln warten.</p>
 
 <h2>4. Thailand — für die kältesten Monate</h2>
 <p>Thailand hat keine offiziellen Naturisteneinrichtungen, aber einige Strände auf weniger touristischen Inseln (Ko Lanta, Ko Phayam) werden von Naturisten problemlos genutzt. Januar und Februar sind die besten Monate: trockenes Klima, warmes Meer, Nebensaison. Dies ist „informeller" Naturismus — keine ACNN-Campingplätze oder erforderliche Mitgliedschaften, aber auf fast menschenleeren Stränden wird niemand stören.</p>
